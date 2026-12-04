@@ -959,6 +959,22 @@
       "2030-31": "$0"
     }
   },
+  "8483930": {
+    "name": "Ivan Ivan",
+    "team": "boston-bruins",
+    "cap_hit": "$850,000",
+    "expiry_year": 2027,
+    "years_remaining": 1,
+    "status": "RFA",
+    "clauses": "",
+    "salary_schedule": {
+      "2026-27": "$850,000",
+      "2027-28": "$0",
+      "2028-29": "$0",
+      "2029-30": "$0",
+      "2030-31": "$0"
+    }
+  },
   "8479325": {
     "name": "Charlie McAvoy",
     "team": "boston-bruins",
@@ -1270,22 +1286,6 @@
     "expiry_year": 2027,
     "years_remaining": 1,
     "status": "UFA",
-    "clauses": "",
-    "salary_schedule": {
-      "2026-27": "$850,000",
-      "2027-28": "$0",
-      "2028-29": "$0",
-      "2029-30": "$0",
-      "2030-31": "$0"
-    }
-  },
-  "8483930": {
-    "name": "Ivan Ivan",
-    "team": "boston-bruins",
-    "cap_hit": "$850,000",
-    "expiry_year": 2027,
-    "years_remaining": 1,
-    "status": "RFA",
     "clauses": "",
     "salary_schedule": {
       "2026-27": "$850,000",
@@ -2335,22 +2335,6 @@
       "2030-31": "$0"
     }
   },
-  "8484234": {
-    "name": "Aydar Suniev",
-    "team": "calgary-flames",
-    "cap_hit": "$923,333",
-    "expiry_year": 2027,
-    "years_remaining": 1,
-    "status": "RFA",
-    "clauses": "",
-    "salary_schedule": {
-      "2026-27": "$923,333",
-      "2027-28": "$0",
-      "2028-29": "$0",
-      "2029-30": "$0",
-      "2030-31": "$0"
-    }
-  },
   "8480259": {
     "name": "Ben Jones",
     "team": "calgary-flames",
@@ -2607,6 +2591,22 @@
       "2030-31": "$0"
     }
   },
+  "8484234": {
+    "name": "Aydar Suniev",
+    "team": "calgary-flames",
+    "cap_hit": "$923,333",
+    "expiry_year": 2027,
+    "years_remaining": 1,
+    "status": "RFA",
+    "clauses": "",
+    "salary_schedule": {
+      "2026-27": "$923,333",
+      "2027-28": "$0",
+      "2028-29": "$0",
+      "2029-30": "$0",
+      "2030-31": "$0"
+    }
+  },
   "8484180": {
     "name": "Samuel Honzek",
     "team": "calgary-flames",
@@ -2713,22 +2713,6 @@
     "clauses": "",
     "salary_schedule": {
       "2026-27": "$950,000",
-      "2027-28": "$0",
-      "2028-29": "$0",
-      "2029-30": "$0",
-      "2030-31": "$0"
-    }
-  },
-  "8484256": {
-    "name": "Jake Livingstone",
-    "team": "calgary-flames",
-    "cap_hit": "$850,000",
-    "expiry_year": 2027,
-    "years_remaining": 1,
-    "status": "UFA",
-    "clauses": "",
-    "salary_schedule": {
-      "2026-27": "$850,000",
       "2027-28": "$0",
       "2028-29": "$0",
       "2029-30": "$0",
@@ -3418,6 +3402,22 @@
     "salary_schedule": {
       "2026-27": "$912,500",
       "2027-28": "$912,500",
+      "2028-29": "$0",
+      "2029-30": "$0",
+      "2030-31": "$0"
+    }
+  },
+  "8486298": {
+    "name": "Zachary Sawchenko",
+    "team": "carolina-hurricanes",
+    "cap_hit": "$850,000",
+    "expiry_year": 2027,
+    "years_remaining": 1,
+    "status": "UFA",
+    "clauses": "",
+    "salary_schedule": {
+      "2026-27": "$850,000",
+      "2027-28": "$0",
       "2028-29": "$0",
       "2029-30": "$0",
       "2030-31": "$0"
@@ -4559,6 +4559,22 @@
       "2030-31": "$0"
     }
   },
+  "8484497": {
+    "name": "Maros Jedlicka",
+    "team": "colorado-avalanche",
+    "cap_hit": "$885,000",
+    "expiry_year": 2028,
+    "years_remaining": 2,
+    "status": "RFA",
+    "clauses": "",
+    "salary_schedule": {
+      "2026-27": "$885,000",
+      "2027-28": "$885,000",
+      "2028-29": "$0",
+      "2029-30": "$0",
+      "2030-31": "$0"
+    }
+  },
   "8485105": {
     "name": "Nikita Prishchepov",
     "team": "colorado-avalanche",
@@ -4691,14 +4707,14 @@
     "name": "Alex Gagne",
     "team": "colorado-avalanche",
     "cap_hit": "$910,000",
-    "expiry_year": 2027,
-    "years_remaining": 1,
+    "expiry_year": 2029,
+    "years_remaining": 3,
     "status": "RFA",
     "clauses": "",
     "salary_schedule": {
       "2026-27": "$910,000",
-      "2027-28": "$0",
-      "2028-29": "$0",
+      "2027-28": "$925,000",
+      "2028-29": "$925,000",
       "2029-30": "$0",
       "2030-31": "$0"
     }
@@ -5279,6 +5295,22 @@
       "2030-31": "$0"
     }
   },
+  "8483804": {
+    "name": "Riley Bezeau",
+    "team": "columbus-blue-jackets",
+    "cap_hit": "$940,000",
+    "expiry_year": 2027,
+    "years_remaining": 1,
+    "status": "RFA",
+    "clauses": "",
+    "salary_schedule": {
+      "2026-27": "$940,000",
+      "2027-28": "$0",
+      "2028-29": "$0",
+      "2029-30": "$0",
+      "2030-31": "$0"
+    }
+  },
   "8482881": {
     "name": "Max McCue",
     "team": "columbus-blue-jackets",
@@ -5321,6 +5353,22 @@
     "clauses": "",
     "salary_schedule": {
       "2026-27": "$859,999",
+      "2027-28": "$0",
+      "2028-29": "$0",
+      "2029-30": "$0",
+      "2030-31": "$0"
+    }
+  },
+  "8482744": {
+    "name": "James Malatesta",
+    "team": "columbus-blue-jackets",
+    "cap_hit": "$850,000",
+    "expiry_year": 2027,
+    "years_remaining": 1,
+    "status": "RFA",
+    "clauses": "",
+    "salary_schedule": {
+      "2026-27": "$850,000",
       "2027-28": "$0",
       "2028-29": "$0",
       "2029-30": "$0",
@@ -6378,6 +6426,22 @@
     "salary_schedule": {
       "2026-27": "$850,000",
       "2027-28": "$0",
+      "2028-29": "$0",
+      "2029-30": "$0",
+      "2030-31": "$0"
+    }
+  },
+  "8482762": {
+    "name": "Simon Edvinsson",
+    "team": "detroit-red-wings",
+    "cap_hit": "$9,500,000",
+    "expiry_year": 2028,
+    "years_remaining": 2,
+    "status": "RFA",
+    "clauses": "",
+    "salary_schedule": {
+      "2026-27": "$9,500,000",
+      "2027-28": "$9,500,000",
       "2028-29": "$0",
       "2029-30": "$0",
       "2030-31": "$0"
@@ -7498,6 +7562,22 @@
     "salary_schedule": {
       "2026-27": "$894,166",
       "2027-28": "$894,166",
+      "2028-29": "$0",
+      "2029-30": "$0",
+      "2030-31": "$0"
+    }
+  },
+  "8479388": {
+    "name": "Riley Stillman",
+    "team": "edmonton-oilers",
+    "cap_hit": "$850,000",
+    "expiry_year": 2027,
+    "years_remaining": 1,
+    "status": "UFA",
+    "clauses": "",
+    "salary_schedule": {
+      "2026-27": "$850,000",
+      "2027-28": "$0",
       "2028-29": "$0",
       "2029-30": "$0",
       "2030-31": "$0"
@@ -9723,6 +9803,22 @@
       "2026-27": "$958,333",
       "2027-28": "$958,333",
       "2028-29": "$958,333",
+      "2029-30": "$0",
+      "2030-31": "$0"
+    }
+  },
+  "8483918": {
+    "name": "Riley Mercer",
+    "team": "minnesota-wild",
+    "cap_hit": "$920,000",
+    "expiry_year": 2028,
+    "years_remaining": 2,
+    "status": "RFA",
+    "clauses": "",
+    "salary_schedule": {
+      "2026-27": "$920,000",
+      "2027-28": "$920,000",
+      "2028-29": "$0",
       "2029-30": "$0",
       "2030-31": "$0"
     }
@@ -12751,6 +12847,22 @@
       "2030-31": "$0"
     }
   },
+  "8477320": {
+    "name": "Anton Blidh",
+    "team": "new-york-rangers",
+    "cap_hit": "$850,000",
+    "expiry_year": 2027,
+    "years_remaining": 1,
+    "status": "UFA",
+    "clauses": "",
+    "salary_schedule": {
+      "2026-27": "$850,000",
+      "2027-28": "$0",
+      "2028-29": "$0",
+      "2029-30": "$0",
+      "2030-31": "$0"
+    }
+  },
   "8479323": {
     "name": "Adam Fox",
     "team": "new-york-rangers",
@@ -13137,22 +13249,6 @@
   },
   "8475413": {
     "name": "Justin Dowling",
-    "team": "new-york-rangers",
-    "cap_hit": "$850,000",
-    "expiry_year": 2027,
-    "years_remaining": 1,
-    "status": "UFA",
-    "clauses": "",
-    "salary_schedule": {
-      "2026-27": "$850,000",
-      "2027-28": "$0",
-      "2028-29": "$0",
-      "2029-30": "$0",
-      "2030-31": "$0"
-    }
-  },
-  "8477320": {
-    "name": "Anton Blidh",
     "team": "new-york-rangers",
     "cap_hit": "$850,000",
     "expiry_year": 2027,
@@ -13807,18 +13903,18 @@
       "2030-31": "$0"
     }
   },
-  "8484759": {
-    "name": "Carter Yakemchuk",
+  "8484847": {
+    "name": "Gabriel Eliasson",
     "team": "ottawa-senators",
-    "cap_hit": "$941,667",
+    "cap_hit": "$1,007,500",
     "expiry_year": 2029,
     "years_remaining": 3,
     "status": "RFA",
     "clauses": "",
     "salary_schedule": {
-      "2026-27": "$941,667",
-      "2027-28": "$941,667",
-      "2028-29": "$941,667",
+      "2026-27": "$1,007,500",
+      "2027-28": "$1,007,500",
+      "2028-29": "$1,007,500",
       "2029-30": "$0",
       "2030-31": "$0"
     }
@@ -14106,6 +14202,22 @@
     "salary_schedule": {
       "2026-27": "$1,100,000",
       "2027-28": "$1,100,000",
+      "2028-29": "$0",
+      "2029-30": "$0",
+      "2030-31": "$0"
+    }
+  },
+  "8483787": {
+    "name": "Cole Knuble",
+    "team": "philadelphia-flyers",
+    "cap_hit": "$980,000",
+    "expiry_year": 2028,
+    "years_remaining": 2,
+    "status": "RFA",
+    "clauses": "",
+    "salary_schedule": {
+      "2026-27": "$980,000",
+      "2027-28": "$980,000",
       "2028-29": "$0",
       "2029-30": "$0",
       "2030-31": "$0"
@@ -14411,22 +14523,6 @@
       "2026-27": "$985,000",
       "2027-28": "$985,000",
       "2028-29": "$985,000",
-      "2029-30": "$0",
-      "2030-31": "$0"
-    }
-  },
-  "8483787": {
-    "name": "Cole Knuble",
-    "team": "philadelphia-flyers",
-    "cap_hit": "$980,000",
-    "expiry_year": 2028,
-    "years_remaining": 2,
-    "status": "RFA",
-    "clauses": "",
-    "salary_schedule": {
-      "2026-27": "$980,000",
-      "2027-28": "$980,000",
-      "2028-29": "$0",
       "2029-30": "$0",
       "2030-31": "$0"
     }
@@ -15226,38 +15322,6 @@
     "salary_schedule": {
       "2026-27": "$850,000",
       "2027-28": "$0",
-      "2028-29": "$0",
-      "2029-30": "$0",
-      "2030-31": "$0"
-    }
-  },
-  "8486169": {
-    "name": "Jake Livanavage",
-    "team": "pittsburgh-penguins",
-    "cap_hit": "$975,000",
-    "expiry_year": 2027,
-    "years_remaining": 1,
-    "status": "RFA",
-    "clauses": "",
-    "salary_schedule": {
-      "2026-27": "$975,000",
-      "2027-28": "$0",
-      "2028-29": "$0",
-      "2029-30": "$0",
-      "2030-31": "$0"
-    }
-  },
-  "8485019": {
-    "name": "Chase Pietila",
-    "team": "pittsburgh-penguins",
-    "cap_hit": "$960,000",
-    "expiry_year": 2028,
-    "years_remaining": 2,
-    "status": "RFA",
-    "clauses": "",
-    "salary_schedule": {
-      "2026-27": "$960,000",
-      "2027-28": "$960,000",
       "2028-29": "$0",
       "2029-30": "$0",
       "2030-31": "$0"
@@ -17407,6 +17471,22 @@
       "2030-31": "$0"
     }
   },
+  "8484810": {
+    "name": "Lukas Fischer",
+    "team": "st-louis-blues",
+    "cap_hit": "$965,000",
+    "expiry_year": 2029,
+    "years_remaining": 3,
+    "status": "RFA",
+    "clauses": "",
+    "salary_schedule": {
+      "2026-27": "$965,000",
+      "2027-28": "$965,000",
+      "2028-29": "$965,000",
+      "2029-30": "$0",
+      "2030-31": "$0"
+    }
+  },
   "8484188": {
     "name": "Theo Lindstein",
     "team": "st-louis-blues",
@@ -17745,22 +17825,6 @@
   },
   "8477149": {
     "name": "Scott Sabourin",
-    "team": "tampa-bay-lightning",
-    "cap_hit": "$850,000",
-    "expiry_year": 2027,
-    "years_remaining": 1,
-    "status": "UFA",
-    "clauses": "",
-    "salary_schedule": {
-      "2026-27": "$850,000",
-      "2027-28": "$0",
-      "2028-29": "$0",
-      "2029-30": "$0",
-      "2030-31": "$0"
-    }
-  },
-  "8481720": {
-    "name": "Nicholas Abruzzese",
     "team": "tampa-bay-lightning",
     "cap_hit": "$850,000",
     "expiry_year": 2027,
@@ -18799,6 +18863,22 @@
       "2030-31": "$0"
     }
   },
+  "8481662": {
+    "name": "Henrik Rybinski",
+    "team": "toronto-maple-leafs",
+    "cap_hit": "$875,000",
+    "expiry_year": 2028,
+    "years_remaining": 2,
+    "status": "UFA",
+    "clauses": "",
+    "salary_schedule": {
+      "2026-27": "$875,000",
+      "2027-28": "$875,000",
+      "2028-29": "$0",
+      "2029-30": "$0",
+      "2030-31": "$0"
+    }
+  },
   "8479968": {
     "name": "Vinni Lettieri",
     "team": "toronto-maple-leafs",
@@ -19359,22 +19439,6 @@
       "2030-31": "$0"
     }
   },
-  "8485010": {
-    "name": "Gregor Biber",
-    "team": "utah-mammoth",
-    "cap_hit": "$1,002,500",
-    "expiry_year": 2029,
-    "years_remaining": 3,
-    "status": "RFA",
-    "clauses": "",
-    "salary_schedule": {
-      "2026-27": "$1,002,500",
-      "2027-28": "$1,002,500",
-      "2028-29": "$1,002,500",
-      "2029-30": "$0",
-      "2030-31": "$0"
-    }
-  },
   "8479369": {
     "name": "Andrew Peeke",
     "team": "utah-mammoth",
@@ -19419,6 +19483,22 @@
       "2026-27": "$972,500",
       "2027-28": "$972,500",
       "2028-29": "$0",
+      "2029-30": "$0",
+      "2030-31": "$0"
+    }
+  },
+  "8484880": {
+    "name": "Tomas Lavoie",
+    "team": "utah-mammoth",
+    "cap_hit": "$965,000",
+    "expiry_year": 2029,
+    "years_remaining": 3,
+    "status": "RFA",
+    "clauses": "",
+    "salary_schedule": {
+      "2026-27": "$965,000",
+      "2027-28": "$965,000",
+      "2028-29": "$965,000",
       "2029-30": "$0",
       "2030-31": "$0"
     }
@@ -19679,6 +19759,22 @@
       "2030-31": "$0"
     }
   },
+  "8485010": {
+    "name": "Gregor Biber",
+    "team": "utah-mammoth",
+    "cap_hit": "$1,002,500",
+    "expiry_year": 2029,
+    "years_remaining": 3,
+    "status": "RFA",
+    "clauses": "",
+    "salary_schedule": {
+      "2026-27": "$1,002,500",
+      "2027-28": "$1,002,500",
+      "2028-29": "$1,002,500",
+      "2029-30": "$0",
+      "2030-31": "$0"
+    }
+  },
   "8485375": {
     "name": "Max Psenicka",
     "team": "utah-mammoth",
@@ -19691,22 +19787,6 @@
       "2026-27": "$997,500",
       "2027-28": "$997,500",
       "2028-29": "$997,500",
-      "2029-30": "$0",
-      "2030-31": "$0"
-    }
-  },
-  "8484880": {
-    "name": "Tomas Lavoie",
-    "team": "utah-mammoth",
-    "cap_hit": "$965,000",
-    "expiry_year": 2029,
-    "years_remaining": 3,
-    "status": "RFA",
-    "clauses": "",
-    "salary_schedule": {
-      "2026-27": "$965,000",
-      "2027-28": "$965,000",
-      "2028-29": "$965,000",
       "2029-30": "$0",
       "2030-31": "$0"
     }
@@ -20431,6 +20511,22 @@
       "2030-31": "$0"
     }
   },
+  "8482839": {
+    "name": "Cole Clayton",
+    "team": "vancouver-canucks",
+    "cap_hit": "$850,000",
+    "expiry_year": 2027,
+    "years_remaining": 1,
+    "status": "UFA",
+    "clauses": "",
+    "salary_schedule": {
+      "2026-27": "$850,000",
+      "2027-28": "$0",
+      "2028-29": "$0",
+      "2029-30": "$0",
+      "2030-31": "$0"
+    }
+  },
   "8485401": {
     "name": "Aleksei Medvedev",
     "team": "vancouver-canucks",
@@ -20698,6 +20794,22 @@
     "salary_schedule": {
       "2026-27": "$875,000",
       "2027-28": "$875,000",
+      "2028-29": "$0",
+      "2029-30": "$0",
+      "2030-31": "$0"
+    }
+  },
+  "8482125": {
+    "name": "Alexander Holtz",
+    "team": "vegas-golden-knights",
+    "cap_hit": "$835,352",
+    "expiry_year": 2027,
+    "years_remaining": 1,
+    "status": "RFA",
+    "clauses": "",
+    "salary_schedule": {
+      "2026-27": "$835,352",
+      "2027-28": "$0",
       "2028-29": "$0",
       "2029-30": "$0",
       "2030-31": "$0"
@@ -21023,22 +21135,6 @@
       "2030-31": "$0"
     }
   },
-  "8482125": {
-    "name": "Alexander Holtz",
-    "team": "vegas-golden-knights",
-    "cap_hit": "$835,352",
-    "expiry_year": 2027,
-    "years_remaining": 1,
-    "status": "RFA",
-    "clauses": "",
-    "salary_schedule": {
-      "2026-27": "$835,352",
-      "2027-28": "$0",
-      "2028-29": "$0",
-      "2029-30": "$0",
-      "2030-31": "$0"
-    }
-  },
   "8486083": {
     "name": "Juho Piiparinen",
     "team": "vegas-golden-knights",
@@ -21137,6 +21233,22 @@
   },
   "8481572": {
     "name": "Ville Heinola",
+    "team": "vegas-golden-knights",
+    "cap_hit": "$850,000",
+    "expiry_year": 2027,
+    "years_remaining": 1,
+    "status": "UFA",
+    "clauses": "",
+    "salary_schedule": {
+      "2026-27": "$850,000",
+      "2027-28": "$0",
+      "2028-29": "$0",
+      "2029-30": "$0",
+      "2030-31": "$0"
+    }
+  },
+  "8482141": {
+    "name": "Lukas Cormier",
     "team": "vegas-golden-knights",
     "cap_hit": "$850,000",
     "expiry_year": 2027,
@@ -22454,6 +22566,22 @@
     "expiry_year": 2028,
     "years_remaining": 2,
     "status": "UFA",
+    "clauses": "",
+    "salary_schedule": {
+      "2026-27": "$875,000",
+      "2027-28": "$875,000",
+      "2028-29": "$0",
+      "2029-30": "$0",
+      "2030-31": "$0"
+    }
+  },
+  "8482787": {
+    "name": "Nikita Chibrikov",
+    "team": "winnipeg-jets",
+    "cap_hit": "$875,000",
+    "expiry_year": 2028,
+    "years_remaining": 2,
+    "status": "RFA",
     "clauses": "",
     "salary_schedule": {
       "2026-27": "$875,000",
